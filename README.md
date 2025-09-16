@@ -1,2 +1,16 @@
-# Getting-started-with-python
-This repository is a collection of Python codes and examples for beginners. It covers all the basic topics step by step, including variables, control flow, functions, OOP, data structures, and simple algorithms. The goal is to make learning Python easy, clear, and practical for anyone starting their programming journey.
+Intro to Python
+
+This repository is a collection of Python code and examples for beginners.  
+It covers Python topics in a step-by-step manner, from the basics to more advanced concepts.  
+The goal is to make learning Python simple, clear, and practical.
+
+📂 Topics Covered
+- Basics (variables, data types, operators)
+- Control Flow (if-else, loops)
+- Functions
+- Extra practice codes
+
+🛠 How to Use
+1. Clone this repository:
+   ```bash
+   git clone https://github.com/your-username/intro-to-python.git
